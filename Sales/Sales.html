@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales</title>
+  <link rel="stylesheet" href="Sales.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Sales Performance</h1>
+
+    <!-- Chart Section -->
+    <div class="chart-container">
+      <canvas id="salesChart"></canvas>
+    </div>
+
+    <!-- Sales Table -->
+    <div class="sales-table">
+      <h2>Sales Summary</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Month</th>
+            <th>Units Sold</th>
+            <th>Total Revenue ($)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>January</td>
+            <td>1,200</td>
+            <td>24,000</td>
+          </tr>
+          <tr>
+            <td>February</td>
+            <td>1,500</td>
+            <td>30,000</td>
+          </tr>
+          <tr>
+            <td>March</td>
+            <td>1,800</td>
+            <td>36,000</td>
+          </tr>
+          <tr>
+            <td>April</td>
+            <td>2,200</td>
+            <td>44,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="register-link">
+      <p>Want more details? <a href="#">Contact Us</a></p>
+    </div>
+  </div>
+
+  <script src="Sales.js"></script>
+</body>
+</html>
